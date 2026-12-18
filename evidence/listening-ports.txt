@@ -1,0 +1,12 @@
+Netid State  Recv-Q Send-Q                    Local Address:Port  Peer Address:PortProcess                                  
+udp   UNCONN 0      0                           224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=5494,fd=190))      
+udp   UNCONN 0      0                           224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=5494,fd=187))      
+udp   UNCONN 0      0                           224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=5494,fd=182))      
+udp   UNCONN 0      0                           224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=5494,fd=180))      
+udp   UNCONN 0      0      [fe80::4859:4f7f:b6c0:eeb8]%eth2:546           [::]:*    users:(("NetworkManager",pid=569,fd=34))
+tcp   LISTEN 0      4096                          127.0.0.1:44877      0.0.0.0:*    users:(("containerd",pid=95975,fd=9))   
+tcp   LISTEN 0      4096                          127.0.0.1:3000       0.0.0.0:*    users:(("docker-proxy",pid=105502,fd=7))
+tcp   LISTEN 0      10                            127.0.0.1:46251      0.0.0.0:*    users:(("chrome",pid=16834,fd=51))      
+tcp   LISTEN 0      50                   [::ffff:127.0.0.1]:8080             *:*    users:(("java",pid=1668,fd=22))         
+tcp   LISTEN 0      50                   [::ffff:127.0.0.1]:32931            *:*    users:(("java",pid=1668,fd=34))         
+LISTEN 0      4096            127.0.0.1:3000       0.0.0.0:*    users:(("docker-proxy",pid=105502,fd=7))

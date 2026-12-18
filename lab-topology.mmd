@@ -1,0 +1,13 @@
+flowchart TB
+    A["Kali Linux VM"]
+    B["Docker Engine"]
+    C["OWASP Juice Shop Container"]
+    D["127.0.0.1:3000"]
+    E["Firefox Browser"]
+
+    A --> B
+    B --> C
+    C --> D
+    E --> D
+
+    style C fill:#d1fae5,stroke:#16a34a
