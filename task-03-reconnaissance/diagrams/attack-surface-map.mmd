@@ -1,0 +1,20 @@
+
+flowchart TD
+    A["Kali Linux / Browser"]
+    B["Local Access<br/>127.0.0.1:3000"]
+    C["Docker Container<br/>OWASP Juice Shop<br/>172.17.0.2"]
+    D["TCP Port 3000<br/>HTTP Application"]
+    E["Search API<br/>GET /rest/products/search"]
+    F["Query Parameter<br/>q"]
+    G["Static Product Assets<br/>/assets/public/images/products/"]
+    H["HTTP Response Headers"]
+    I["robots.txt<br/>/ftp/ entry observed"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    D --> G
+    D --> H
+    D --> I

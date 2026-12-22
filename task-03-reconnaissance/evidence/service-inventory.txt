@@ -1,0 +1,18 @@
+Application: OWASP Juice Shop
+Target: http://127.0.0.1:3000
+Container: juice-shop
+Docker Image: bkimminich/juice-shop
+Container IP: 172.17.0.2
+Docker Network: bridge
+Host Binding: 127.0.0.1:3000
+Protocol: HTTP
+Port: TCP/3000
+HTTP Status: 200 OK
+Technology Fingerprinting: WhatWeb
+Detected: HTML5, JavaScript module scripts
+Search Route: /#/search?q=apple
+Search API: /rest/products/search
+Search API Method: GET
+Search API Response: JSON
+Search Parameter Value: Not confirmed
+Observed Features: Search, Login, Account, Products, Shopping Basket

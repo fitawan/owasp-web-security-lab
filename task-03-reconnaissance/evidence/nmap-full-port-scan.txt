@@ -1,0 +1,9 @@
+# Nmap 7.94SVN scan initiated Mon Dec 21 12:04:27 2026 as: nmap -sT -p- --open -oN /home/kali/owasp-web-security-lab/task-03-reconnaissance/evidence/nmap-full-port-scan.txt 172.17.0.2
+Nmap scan report for 172.17.0.2
+Host is up (0.00015s latency).
+Not shown: 65534 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+3000/tcp open  ppp
+MAC Address: 4E:79:DC:CC:10:C8 (Unknown)
+
+# Nmap done at Mon Dec 21 12:04:29 2026 -- 1 IP address (1 host up) scanned in 2.62 seconds
